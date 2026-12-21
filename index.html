@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduTrack AI | Student Learning Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="logo">E</span> EduTrack <b>AI</b></a>
+    <nav><a href="#dashboard">Dashboard</a><a href="#planner">Study Planner</a><a href="#notes">Notes</a><a href="#quiz">Quiz</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div><p class="eyebrow">YOUR SMART STUDY COMPANION</p><h1>Study smarter.<br><span>Achieve more.</span></h1>
+      <p class="intro">Organise your learning, track your study goals and practise with quick quizzes in one simple place.</p>
+      <a class="primary" href="#dashboard">Explore dashboard</a></div>
+      <div class="hero-card"><div class="spark">✦</div><p class="muted">TODAY'S FOCUS</p><h2>Small steps<br>make big progress.</h2><div class="progress"><span></span></div><small>Build a consistent study habit</small></div>
+    </section>
+    <section id="dashboard" class="section"><div class="section-head"><div><p class="eyebrow">OVERVIEW</p><h2>Your learning dashboard</h2></div><span class="date" id="today"></span></div>
+      <div class="stats"><article class="stat"><span>📚</span><p>Study subjects</p><h3>4</h3></article><article class="stat"><span>🎯</span><p>Weekly goal</p><h3>10 hours</h3></article><article class="stat"><span>🧠</span><p>Practice mode</p><h3>Ready</h3></article></div>
+    </section>
+    <section id="planner" class="section split"><div><p class="eyebrow">PLAN YOUR DAY</p><h2>Study planner</h2><p class="muted">Add a task and tick it off when you finish.</p></div>
+      <div class="panel"><form id="taskForm"><input id="taskInput" placeholder="Example: Revise Python basics" required><button class="primary" type="submit">Add task</button></form><ul id="taskList" class="task-list"><li class="empty">Your study tasks will appear here.</li></ul></div>
+    </section>
+    <section id="notes" class="section split"><div><p class="eyebrow">KEEP IDEAS TOGETHER</p><h2>Quick notes</h2><p class="muted">Write a short note and save it in this browser.</p></div>
+      <div class="panel"><textarea id="noteInput" rows="4" placeholder="Write your learning notes here..."></textarea><button class="primary" id="saveNote">Save note</button><p id="noteStatus" class="muted" aria-live="polite"></p></div>
+    </section>
+    <section id="quiz" class="section"><p class="eyebrow">TEST YOURSELF</p><h2>Quick knowledge check</h2><div class="quiz panel"><p id="question">What does HTML stand for?</p><div id="answers" class="answers"></div><p id="feedback" aria-live="polite"></p><button id="nextQuestion" class="primary" hidden>Next question</button></div></section>
+  </main>
+  <footer>EduTrack AI · Student project concept · Learn a little every day.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
